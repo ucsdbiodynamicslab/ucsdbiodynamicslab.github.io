@@ -1,0 +1,33 @@
+Publications that reference supplementary material but whose PDF in this directory
+does NOT include that supplement combined with the main text.
+Format: Title | Year | Journal   [note, where relevant]
+Generated 2026-11-11 from a scan of all PDFs in this directory (72 entries).
+Updated 2026-11-13: removed the 58 entries whose PDFs were replaced with improved copies (14 remain).
+Updated 2026-11-23: supplements appended for 'Inter-species population dynamics...' (figure supplements
+  from the manuscript version) and 'Prediction and measurement of an autoregulatory genetic module' (SOM) (12 remain).
+
+Age-dependent aggregation of ribosomal RNA-binding proteins links deterioration in chromatin stability with challenges to proteostasis | 2022 | eLife   [figure supplements are online-only]
+Buckling instability in ordered bacterial colonies | 2011 | Physical Biology
+Delay-induced stochastic oscillations in gene regulation | 2005 | PNAS
+Dual delayed feedback provides sensitivity and robustness to the NF-kB signaling module | 2013 | PLoS Computational Biology
+Fabrication of microfluidic devices for continuously monitoring yeast aging | 2023 | Bio-protocol   [supplement is downloadable AutoCAD design files]
+Flower-like patterns in multi-species bacterial colonies | 2020 | eLife   [appendices included; figure supplements are online-only]
+In silico patterning of vascular mesenchymal cells in three dimensions | 2011 | PLoS ONE
+Microfluidics-based analysis of contact-dependent bacterial interactions | 2018 | Bio-protocol   [supplement is a mask-design file]
+Nutrient gradients mediate creation of highly resistant layers in structured microbial populations during antibiotic exposures | 2022 | bioRxiv
+One-day construction of multiplex arrays to harness natural CRISPR systems | 2020 | bioRxiv
+Phenotypic variability of growing cellular populations | 2007 | PNAS
+Turing patterning using gene circuits with gas-induced degradation of quorum sensing molecules | 2016 | PLoS ONE
+
+
+Checked and EXCLUDED because the supplement is already combined in the PDF:
+  - Age-dependent aggregation of ribosomal RNA-binding proteins ... with loss of proteostasis (bioRxiv)
+  - Budfinder: a masked autoencoder vision transformer framework for yeast budding detection (bioRxiv)
+  - Design, mutate, screen: high-throughput creation of genetic clocks with different period-amplitude characteristics (bioRxiv)
+  - Genome-scale transcriptional dynamics and environmental biosensing (PNAS 2020)
+  - Host evolution improves genetic circuit function in complex growth environments (ACS Synth Biol)
+  - In vivo gene expression dynamics of tumor-targeted bacteria (ACS Synth Biol)
+  - The balance of stromal BMP signaling mediated by GREM1 and ISLR drives colorectal carcinogenesis (Gastroenterology 2021)
+
+Not verifiable: ARenormalizationGroupStudyOfSelfOrganizedCriticality.pdf is an image-only
+dissertation preview with no extractable text (dissertations rarely have separate supplements).
