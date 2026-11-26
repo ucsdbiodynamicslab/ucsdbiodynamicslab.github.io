@@ -253,8 +253,16 @@ The script never starts from scratch: it reads the existing ```publications.yml`
 
 - A fetched paper is matched to an existing entry by **link (DOI) first**, then by **title ignoring case and punctuation**. Matched entries are updated with the latest metadata but **keep their ```pubID```**, so PDF links don't break if a title changes.
 - Papers with no match are added, with a ```pubID``` generated from the title.
-- Entries are never deleted by the bot, so anything added or kept by hand stays.
-- Papers listed in ```_data/biodynamics-lab/publications_exclude.yml``` are never added. **To permanently remove a paper, delete it from ```publications.yml``` and add it to the exclude list**, or the bot will add it back on its next run.
+- Corrections, errata, publisher's notes, eLife author responses and supplementary/supporting information records are never added.
+- The bot only deletes duplicates:
+  - an entry whose link is the same as an earlier entry's (e.g. two copies left by a git merge)
+  - a preprint (bioRxiv/medRxiv, arXiv, Research Square, Preprints.org) or a record with no DOI, once a published version **with the same title** is listed. If that published version is new, it takes over the old entry's ```pubID```, so its PDF stays linked.
+
+  Everything else added or kept by hand stays.
+- Papers listed in ```_data/biodynamics-lab/publications_exclude.yml``` are never added. **To permanently remove a paper, delete it from ```publications.yml``` and add it to the exclude list**, or the bot will add it back on its next run. If the paper's title is the same as one you want to keep (e.g. a preprint), exclude it by ```link``` only: a title entry excludes every paper with that title.
+- A preprint whose title changed before publication isn't recognized as the same paper, so remove it by hand and exclude it by link.
+
+**Before editing ```publications.yml``` by hand, run ```git pull```** so you're working on the bot's latest version. Otherwise git may merge your edit and the bot's change to the same paper at different lines without a conflict, leaving two copies.
 
 Output file:
 

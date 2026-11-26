@@ -213,18 +213,89 @@ def title_key(title):
     return generate_pub_id(title or "").lower() or None
 
 
+# DOI prefixes of preprint servers: bioRxiv/medRxiv, arXiv, Research Square, Preprints.org
+PREPRINT_DOI_PREFIXES = ("10.1101/", "10.48550/", "10.21203/", "10.20944/")
+
+# Items Semantic Scholar indexes as papers that aren't articles in their own right
+NON_ARTICLE_TITLE = re.compile(
+    r"^\s*(author\s+response|author\s+correction|correction|erratum|corrigendum|publisher\W?s\s+note)\s*(:|to\b)"
+    r"|\b(supplementary|supporting)\s+(information|material)",
+    re.IGNORECASE,
+)
+
+
+def is_non_article(paper):
+    return bool(NON_ARTICLE_TITLE.search(paper.get("title") or ""))
+
+
+def is_published_version(paper):
+    """True for an entry with a DOI that isn't a preprint server's"""
+    link = link_key(paper.get("link")) or ""
+    if not link.startswith("https://doi.org/"):
+        return False
+    doi = link[len("https://doi.org/"):]
+    return not doi.startswith(PREPRINT_DOI_PREFIXES)
+
+
+def drop_duplicate_links(papers):
+    """Remove later entries that share a link with an earlier one.
+
+    publications.yml is also edited by hand, and git can merge a manual edit and a bot
+    run that added the same paper at different lines without a conflict, leaving two copies.
+    """
+    seen = set()
+    kept = []
+    for p in papers:
+        link = link_key(p.get("link"))
+        if link and link in seen:
+            print(f"Removed duplicate entry: {p.get('title')}")
+            continue
+        if link:
+            seen.add(link)
+        kept.append(p)
+    return kept
+
+
+def drop_superseded_versions(papers, new_ids=()):
+    """Remove preprints and DOI-less records when a published version has the same title.
+
+    If the published version was only added in this run, it takes over the dropped entry's
+    pubID so an existing PDF stays linked.
+    """
+    published = {}
+    for p in papers:
+        title = title_key(p.get("title"))
+        if title and is_published_version(p):
+            published.setdefault(title, p)
+
+    kept = []
+    for p in papers:
+        title = title_key(p.get("title"))
+        pub = published.get(title)
+        if pub is None or pub is p or is_published_version(p):
+            kept.append(p)
+            continue
+        print(f"Removed superseded version: {p.get('title')} ({p.get('link')})")
+        if id(pub) in new_ids and p.get("pubID"):
+            pub["pubID"] = p["pubID"]
+    return kept
+
+
 def merge_publications(new_papers, existing_papers, excluded=()):
     """Merge fetched papers into the existing list.
 
     A fetched paper matches an existing entry by link (DOI) first, then by title ignoring
     case and punctuation. Matched entries are updated in place but keep their pubID, so
-    PDF links don't break. Excluded papers are never added.
+    PDF links don't break. Excluded papers, corrections, author responses and supplementary
+    material are never added. Duplicate links are collapsed, and a preprint or DOI-less
+    record is dropped once a published version with the same title is listed.
     """
     excluded_links = {link_key(e.get("link")) for e in excluded} - {None}
     excluded_titles = {title_key(e.get("title")) for e in excluded} - {None}
 
-    # Start with existing papers
-    merged = list(existing_papers)
+    # Start with existing papers, minus any copies left behind by a git merge
+    merged = drop_duplicate_links(existing_papers)
+    new_ids = set()
 
     # Map links/titles to positions in merged (positions stay valid across replacements)
     index_by_link = {}
@@ -251,6 +322,10 @@ def merge_publications(new_papers, existing_papers, excluded=()):
             print(f"Excluded: {paper.get('title')}")
             continue
 
+        if is_non_article(paper):
+            print(f"Skipped non-article: {paper.get('title')}")
+            continue
+
         if link in index_by_link:
             idx = index_by_link[link]
             if idx in claimed:
@@ -269,16 +344,20 @@ def merge_publications(new_papers, existing_papers, excluded=()):
             claimed.add(idx)
         else:
             # Add new paper. A paper whose title matches an already-updated entry (e.g. the
-            # published version of a preprint) ends up with the same pubID and so the same PDF.
+            # published version of a preprint) is added here, then replaces that entry in
+            # drop_superseded_versions below.
             print(f"New: {paper.get('title')}")
             idx = len(merged)
             merged.append(paper)
             claimed.add(idx)
+            new_ids.add(id(paper))
 
         if link:
             index_by_link[link] = idx
         if title:
             index_by_title.setdefault(title, idx)
+
+    merged = drop_superseded_versions(merged, new_ids)
 
     # Sort by year descending
     merged.sort(key=lambda x: x.get("year") or 0, reverse=True)

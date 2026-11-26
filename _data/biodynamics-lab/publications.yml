@@ -87,60 +87,6 @@
   year: 2026
   link: https://doi.org/10.64898/2026.09.28.754546
   pubID: GenomeResolvedEcologyAndEvolutionOfTheMicrobiomeEnabledByQuantitativeLongReadMetagenomics
-- title: Communication Circuits in Bacteria
-  journal: SynBio
-  authors:
-  - Austin Doughty
-  - A. Chiang
-  - Jeff Hasty
-  publication_date: '2026-10-16'
-  year: 2026
-  link: https://doi.org/10.3390/synbio4040020
-  pubID: CommunicationCircuitsInBacteria
-- title: "Tn7 Integration Efficiently Introduces Gene Expression Cassettes into a\
-    \ Gut-Native\n Escherichia coli\n Strain"
-  journal: ACS Synthetic Biology
-  authors:
-  - David M. Zong
-  - Sharyl Bailey
-  - Zainab Fatima
-  - Celeste K. Kanne
-  - Nicole Siguenza
-  - R. Richter
-  - Ian W. Campbell
-  - M. Waldor
-  - You-Song Ding
-  - Jeff Hasty
-  - Amir Zarrinpar
-  publication_date: '2026-10-15'
-  year: 2026
-  link: https://doi.org/10.1021/acssynbio.6c00472
-  pubID: Tn7IntegrationEfficientlyIntroducesGeneExpressionCassettesIntoAGutNativeEscherichiaColiStrain
-- title: 'Author Correction: Divergent metabolic programmes control two populations
-    of MAIT cells that protect the lung.'
-  journal: Nature cell biology
-  authors:
-  - Thomas Riffelmacher
-  - Mallory Paynich Murray
-  - Chantal Wientjens
-  - Shilpi Chandra
-  - Viankail Cedillo-Castelan
-  - Ting-Fang Chou
-  - Sara McArdle
-  - Christopher H. Dillingham
-  - Jordan J. Devereaux
-  - Aaron Nilsen
-  - S. Brunel
-  - David M. Lewinsohn
-  - Jeff Hasty
-  - G. Seumois
-  - Chris A. Benedict
-  - P. Vijayanand
-  - Mitchell Kronenberg
-  publication_date: '2026-11-06'
-  year: 2026
-  link: https://doi.org/10.1038/s41556-026-02153-x
-  pubID: AuthorCorrectionDivergentMetabolicProgrammesControlTwoPopulationsOfMaitCellsThatProtectTheLung
 - title: 'BudFinder: A Masked Auto-Encoder Vision Transformer Framework for Yeast
     Budding Detection'
   journal: bioRxiv
@@ -518,21 +464,6 @@
   year: 2023
   link: https://doi.org/10.1038/s41556-023-01152-6
   pubID: DivergentMetabolicProgrammesControlTwoPopulationsOfMaitCellsThatProtectTheLung
-- title: Enhanced cellular longevity arising from environmental fluctuations
-  journal: bioRxiv
-  authors:
-  - Yu-Ting Liu
-  - Zhen Zhou
-  - Songlin Wu
-  - G. Ni
-  - Alex Zhang
-  - L. Tsimring
-  - J. Hasty
-  - Nan Hao
-  publication_date: '2023-07-07'
-  year: 2023
-  link: https://doi.org/10.1101/2023.07.05.547867
-  pubID: EnhancedCellularLongevityArisingFromEnvironmentalFluctuations
 - title: Fabrication of Microfluidic Devices for Continuously Monitoring Yeast Aging
   journal: Bio-protocol
   authors:
@@ -677,29 +608,6 @@
   year: 2021
   link: https://doi.org/10.3791/62753
   pubID: RapidAffordableAndUncomplicatedProductionOfBacterialCellFreeLysate
-- title: Engineered bacteria detect tumor DNA
-  journal: bioRxiv
-  authors:
-  - Robert M. Cooper
-  - Josephine A. Wright
-  - Jia Q. Ng
-  - J. Goyne
-  - Nobumi Suzuki
-  - Young K. Lee
-  - M. Ichinose
-  - Georgette Radford
-  - F. Ryan
-  - Shalni Kumar
-  - Elaine M. Thomas
-  - L. Vrbanac
-  - Rob Knight
-  - S. Woods
-  - D. Worthley
-  - J. Hasty
-  publication_date: '2021-09-11'
-  year: 2021
-  link: https://doi.org/10.1101/2021.09.10.459858
-  pubID: EngineeredBacteriaDetectTumorDna
 - title: 'Design, Mutate, Screen: High-throughput creation of genetic clocks with
     different period-amplitude characteristics'
   journal: bioRxiv
@@ -730,27 +638,6 @@
   year: 2021
   link: https://www.semanticscholar.org/paper/67171b4ede6e2e353ee7355f5f192184c9625064
   pubID: MultiplexedScreeningOfPopulationLevelSyntheticGeneOscillatorLibraries
-- title: Age-dependent aggregation of ribosomal RNA-binding proteins links deterioration
-    in chromatin stability with loss of proteostasis
-  journal: bioRxiv
-  authors:
-  - Julie Paxman
-  - Zheng Zhou
-  - R. O'Laughlin
-  - Yang Li
-  - Wanying Tian
-  - He-Tian Su
-  - Y. Jiang
-  - Shayna E Holness
-  - Elizabeth Stasiowski
-  - L. Tsimring
-  - L. Pillus
-  - J. Hasty
-  - Nan Hao
-  publication_date: '2021-12-06'
-  year: 2021
-  link: https://doi.org/10.1101/2021.12.06.471495
-  pubID: AgeDependentAggregationOfRibosomalRnaBindingProteinsLinksDeteriorationInChromatinStabilityWithLossOfProteostasis
 - title: Intestinal transgene delivery with native E. coli chassis allows persistent
     physiological changes
   journal: Cell
@@ -815,17 +702,6 @@
   year: 2020
   link: https://doi.org/10.1126/sciadv.aaz8344
   pubID: InterfacingGeneCircuitsWithMicroelectronicsThroughEngineeredPopulationDynamics
-- title: 'Publisher''s Note: Suppression of Beneficial Mutations in Dynamic Microbial
-    Populations [Phys. Rev. Lett. 118, 028102 (2017)].'
-  journal: Physical review letters
-  authors:
-  - Philip Bittihn
-  - J. Hasty
-  - L. Tsimring
-  publication_date: '2020-09-30'
-  year: 2020
-  link: https://doi.org/10.1103/PhysRevLett.125.149901
-  pubID: PublisherSNoteSuppressionOfBeneficialMutationsInDynamicMicrobialPopulationsPhysRevLett1180281022017
 - title: Survival of the weakest in non-transitive asymmetric interactions among strains
     of E. coli
   journal: Nature Communications
@@ -914,15 +790,6 @@
   year: 2020
   link: https://doi.org/10.7554/eLife.48885
   pubID: FlowerLikePatternsInMultiSpeciesBacterialColonies
-- title: One-Day Construction Of Multiplex Arrays to Harness Natural CRISPR Systems
-  journal: bioRxiv
-  authors:
-  - Robert M. Cooper
-  - J. Hasty
-  publication_date: '2020-03-08'
-  year: 2020
-  link: https://doi.org/10.1101/2020.03.06.981316
-  pubID: OneDayConstructionOfMultiplexArraysToHarnessNaturalCrisprSystems
 - title: The Balance of Stromal BMP Signaling Mediated by GREM1 and ISLR Drives Colorectal
     Carcinogenesis
   journal: Gastroenterology
@@ -1040,32 +907,6 @@
   year: 2019
   link: https://doi.org/10.1109/MEMSYS.2019.8870666
   pubID: ArtificialCellOnAChipIntegratedWithProteinDegradation
-- title: 'Author response: Flower-like patterns in multi-species bacterial colonies'
-  journal: eLife
-  authors:
-  - Liyang Xiong
-  - Yuansheng Cao
-  - Robert M. Cooper
-  - W. Rappel
-  - J. Hasty
-  - L. Tsimring
-  publication_date: '2019-10-21'
-  year: 2019
-  link: https://doi.org/10.7554/elife.48885.sa2
-  pubID: AuthorResponseFlowerLikePatternsInMultiSpeciesBacterialColonies
-- title: Flower-like patterns in multi-species biofilms
-  journal: bioRxiv
-  authors:
-  - Liyang Xiong
-  - Yuansheng Cao
-  - Robert M. Cooper
-  - W. Rappel
-  - J. Hasty
-  - L. Tsimring
-  publication_date: '2019-02-15'
-  year: 2019
-  link: https://doi.org/10.1101/550996
-  pubID: FlowerLikePatternsInMultiSpeciesBiofilms
 - title: Advances in quantitative biology methods for studying replicative aging in
     Saccharomyces cerevisiae
   journal: Translational medicine of aging
@@ -1146,17 +987,6 @@
   year: 2017
   link: https://doi.org/10.1038/nmicrobiol.2017.83
   pubID: AStabilizedMicrobialEcosystemOfSelfLimitingBacteriaUsingSyntheticQuorumRegulatedLysis
-- title: 'Author response: Inter-species population dynamics enhance microbial horizontal
-    gene transfer and spread of antibiotic resistance'
-  journal: eLife
-  authors:
-  - Robert M. Cooper
-  - L. Tsimring
-  - J. Hasty
-  publication_date: '2017-07-13'
-  year: 2017
-  link: https://doi.org/10.7554/elife.25950.035
-  pubID: AuthorResponseInterSpeciesPopulationDynamicsEnhanceMicrobialHorizontalGeneTransferAndSpreadOfAntibioticResistance
 - title: 'FBB: a fast Bayesian-bound tool to calibrate RNA-seq aligners'
   journal: Bioinformatics
   authors:
@@ -1198,20 +1028,6 @@
   year: 2017
   link: https://doi.org/10.1101/162768
   pubID: RapidAndScalablePreparationOfBacterialLysatesForCellFreeGeneExpression
-- title: Multi‐generational silencing dynamics control cell aging
-  journal: The FASEB Journal
-  authors:
-  - Nan Hao
-  - Yang Li
-  - Meng Jin
-  - R. O'Laughlin
-  - L. Tsimring
-  - L. Pillus
-  - J. Hasty
-  publication_date: '2017-04-01'
-  year: 2017
-  link: https://doi.org/10.1096/fasebj.31.1_supplement.614.6
-  pubID: MultiGenerationalSilencingDynamicsControlCellAging
 - title: Inter-species population dynamics enhance microbial horizontal gene transfer
     and spread of antibiotic resistance
   journal: eLife
@@ -1273,17 +1089,6 @@
   year: 2016
   link: https://doi.org/10.1016/j.copbio.2016.06.003
   pubID: TranscriptionalRegulationWithCrisprCas9PrinciplesAdvancesAndApplications
-- title: 'Correction: Turing Patterning Using Gene Circuits with Gas-Induced Degradation
-    of Quorum Sensing Molecules'
-  journal: PLoS ONE
-  authors:
-  - B. Borek
-  - J. Hasty
-  - L. Tsimring
-  publication_date: '2016-07-28'
-  year: 2016
-  link: https://doi.org/10.1371/journal.pone.0160272
-  pubID: CorrectionTuringPatterningUsingGeneCircuitsWithGasInducedDegradationOfQuorumSensingMolecules
 - title: Quorum Sensing Communication Modules for Microbial Consortia
   journal: ACS synthetic biology
   authors:
@@ -1426,20 +1231,6 @@
   year: 2014
   link: https://doi.org/10.1103/PHYSREVLETT.113.128102
   pubID: SynchronizationOfDegradeAndFireOscillationsViaACommonActivator
-- title: Cyanobacterial Circadian Clock Proteins
-  journal: null
-  authors:
-  - S. Cohen
-  - M. Erb
-  - Jangir Selimkhanov
-  - Guo-Gang Dong
-  - J. Hasty
-  - J. Pogliano
-  - S. Golden
-  publication_date: null
-  year: 2014
-  link: https://www.semanticscholar.org/paper/dca1c2e012a8a6917a741f7c227fe7f0634464c5
-  pubID: CyanobacterialCircadianClockProteins
 - title: Article Dynamic Localization of the Cyanobacterial Circadian Clock Proteins
   journal: ''
   authors:
@@ -1747,19 +1538,6 @@
   year: 2010
   link: https://doi.org/10.1016/j.fgb.2009.12.013
   pubID: CircadianRhythmsInNeurosporaCrassaDynamicsOfTheClockComponentFrequencyVisualizedUsingAFluorescentReporter
-- title: 'Correlation resonance generated by coupled enzymatic processing : Supplementary
-    information'
-  journal: null
-  authors:
-  - W. Mather
-  - Natalie A. Cookson
-  - J. Hasty
-  - L. Tsimring
-  - Ruth J. Williams
-  publication_date: null
-  year: 2010
-  link: https://www.semanticscholar.org/paper/9a49e0650ec113241b375552c8d5575361df340f
-  pubID: CorrelationResonanceGeneratedByCoupledEnzymaticProcessingSupplementaryInformation
 - title: Correlation resonance generated by coupled enzymatic processing.
   journal: Biophysical journal
   authors:
@@ -1974,18 +1752,6 @@
   year: 2008
   link: https://doi.org/10.1038/nature07389
   pubID: AFastRobustAndTunableSyntheticGeneOscillator
-- title: 'Supplementary Information : Delay-induced degrade-and-fire oscillations
-    in small genetic circuits'
-  journal: null
-  authors:
-  - W. Mather
-  - Matthew R. Bennett
-  - J. Hasty
-  - L. Tsimring
-  publication_date: null
-  year: 2008
-  link: https://www.semanticscholar.org/paper/3bdf29f4321f8b62fbaf62cf095921489d963a38
-  pubID: SupplementaryInformationDelayInducedDegradeAndFireOscillationsInSmallGeneticCircuits
 - title: 'Synthetic Gene Networks: \textit{De novo constructs -- in numero} descriptions'
   journal: Bulletin of the American Physical Society
   authors:
@@ -2166,19 +1932,6 @@
   link: https://doi.org/10.1117/12.609707
   pubID: NonMarkovianProcessesInGeneRegulationKeynoteAddress
 - title: Monitoring dynamics of single-cell gene expression over multiple cell cycles
-    Supplementary Information
-  journal: null
-  authors:
-  - Scott Cookson
-  - N. Ostroff
-  - W. L. Pang
-  - D. Volfson
-  - J. Hasty
-  publication_date: null
-  year: 2005
-  link: https://www.semanticscholar.org/paper/eeeb0695d440f513deec371b8d5faa8c8612c3d5
-  pubID: MonitoringDynamicsOfSingleCellGeneExpressionOverMultipleCellCyclesSupplementaryInformation
-- title: Monitoring dynamics of single-cell gene expression over multiple cell cycles
   journal: Molecular Systems Biology
   authors:
   - Scott Cookson
@@ -2343,15 +2096,6 @@
   year: 2001
   link: https://doi.org/10.1007/S002850100086
   pubID: ComplexLigandProteinSystemsAGloballyConvergentIterativeMethodForTheNMCase
-- title: Protein interactions. Unspinning the web.
-  journal: Nature
-  authors:
-  - J. Hasty
-  - J. J. Collins
-  publication_date: null
-  year: 2001
-  link: https://www.semanticscholar.org/paper/8449c9133f5a53674cc80d7016574e1299f5d901
-  pubID: ProteinInteractionsUnspinningTheWeb
 - title: Stochastic regulation of gene expression
   journal: ''
   authors:
@@ -2418,17 +2162,3 @@
   year: null
   link: https://www.semanticscholar.org/paper/144b836abb41b20393b05e18485d2bcae6cb92ae
   pubID: ModelingTheGeneticDualFeedbackOscillator
-- title: 'Supporting information for: Distributed classiﬁer based on genetically engineered
-    bacterial cell cultures'
-  journal: null
-  authors:
-  - A. Didovyk
-  - O. Kanakov
-  - M. Ivanchenko
-  - J. Hasty
-  - R. Huerta
-  - L. Tsimring
-  publication_date: null
-  year: null
-  link: https://www.semanticscholar.org/paper/60c3259b12e35c3334101b88da493ae41a7cfe5a
-  pubID: SupportingInformationForDistributedClassiErBasedOnGeneticallyEngineeredBacterialCellCultures
