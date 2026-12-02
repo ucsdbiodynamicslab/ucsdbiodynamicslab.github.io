@@ -3,25 +3,25 @@
   authors:
   - Austin Doughty
   - A. Chiang
-  - Jeff Hasty
+  - J. Hasty
   publication_date: '2026-10-16'
   year: 2026
   link: https://doi.org/10.3390/synbio4040020
   pubID: CommunicationCircuitsInBacteria
-- title: "Tn7 Integration Efficiently Introduces Gene Expression Cassettes into a\
-    \ Gut-Native\n Escherichia coli\n Strain"
-  journal: ACS Synthetic Biology
+- title: Tn7 Integration Efficiently Introduces Gene Expression Cassettes into a Gut-Native
+    Escherichia coli Strain.
+  journal: ACS synthetic biology
   authors:
   - David M. Zong
-  - Sharyl Bailey
+  - S. Bailey
   - Zainab Fatima
   - Celeste K. Kanne
   - Nicole Siguenza
-  - R. Richter
-  - Ian W. Campbell
+  - R. A. Richter
+  - I. Campbell
   - M. Waldor
   - You-Song Ding
-  - Jeff Hasty
+  - J. Hasty
   - Amir Zarrinpar
   publication_date: '2026-10-15'
   year: 2026
@@ -32,8 +32,8 @@
   authors:
   - A. Chiang
   - Nicholas Csicsery
-  - R. O'Laughlin
-  - Leo Baumgart
+  - Richard O'Laughlin
+  - Leo A. Baumgart
   - Elizabeth Stasiowski
   - Phuc Nguyen
   - Austin Doughty
@@ -41,10 +41,10 @@
   - Raegan Mink
   - Elina Olson
   - M. Ferry
-  - AM Feist
+  - A. Feist
   - Nan Hao
   - K. Zengler
-  - Jeff Hasty
+  - J. Hasty
   publication_date: '2026-08-01'
   year: 2026
   link: https://doi.org/10.1016/j.cels.2026.101702
@@ -53,8 +53,8 @@
   journal: Genome Biology
   authors:
   - Paige Steppe
-  - Katherine O’Connor
-  - Jeff Hasty
+  - Katherine O'Connor
+  - J. Hasty
   publication_date: '2026-01-28'
   year: 2026
   link: https://doi.org/10.1186/s13059-026-03951-0
@@ -66,27 +66,59 @@
   - M. O. Din
   - C. Brennan
   - Jian-Shu Zhao
-  - Renee Oles
-  - Lucas Patel
-  - Amanda Birmingham
+  - Renee E. Oles
+  - L. Patel
+  - A. Birmingham
   - Dilara M. Sevilir
   - Lauren Hansen
-  - Gillian Wright
+  - G. Wright
   - Madison Ambre
-  - M. Tomita
+  - Meika Tomita
   - Tara Boyer
   - Antonio González
   - G. Ackermann
   - Daniel McDonald
   - Sarah E. Kralicek
-  - Gail Hecht
-  - Jeff Hasty
+  - G. Hecht
+  - J. Hasty
   - L. Smarr
   - R. Knight
   publication_date: '2026-09-29'
   year: 2026
   link: https://doi.org/10.64898/2026.09.28.754546
   pubID: GenomeResolvedEcologyAndEvolutionOfTheMicrobiomeEnabledByQuantitativeLongReadMetagenomics
+- title: 'BudFinder: A Masked Auto-Encoder vision transformer framework for yeast
+    budding detection and lifespan quantification'
+  journal: PLOS Computational Biology
+  authors:
+  - Phuc Nguyen
+  - Zahra Mousavi Karimi
+  - Adrian Layer
+  - Markus B. Wan
+  - He-Tian Su
+  - J. Hasty
+  - Nan Hao
+  publication_date: '2026-05-01'
+  year: 2026
+  link: https://doi.org/10.1371/journal.pcbi.1013700
+  pubID: BudfinderAMaskedAutoEncoderVisionTransformerFrameworkForYeastBuddingDetectionAndLifespanQuantification
+- title: Patient-derived organoids reveal strain-specific efficacy of engineered bacteria
+    in colorectal cancer
+  journal: Communications Medicine
+  authors:
+  - Katherine O'Connor
+  - Deniz Erkok
+  - Josephine A. Wright
+  - Paige Steppe
+  - K. Barratt
+  - L. Vrbanac
+  - D. Worthley
+  - S. Woods
+  - J. Hasty
+  publication_date: '2026-11-18'
+  year: 2026
+  link: https://doi.org/10.1038/s43856-026-01992-x
+  pubID: PatientDerivedOrganoidsRevealStrainSpecificEfficacyOfEngineeredBacteriaInColorectalCancer
 - title: 'BudFinder: A Masked Auto-Encoder Vision Transformer Framework for Yeast
     Budding Detection'
   journal: bioRxiv
@@ -96,7 +128,7 @@
   - Adrian Layer
   - Markus B. Wan
   - He-Tian Su
-  - Jeff Hasty
+  - J. Hasty
   - Nan Hao
   publication_date: '2025-11-05'
   year: 2025
@@ -107,8 +139,8 @@
   authors:
   - A. Chiang
   - Nicholas Csicsery
-  - R. O'Laughlin
-  - Leo Baumgart
+  - Richard O'Laughlin
+  - Leo A. Baumgart
   - Elizabeth Stasiowski
   - Phuc Nguyen
   - Austin Doughty
@@ -119,7 +151,7 @@
   - A. Feist
   - Nan Hao
   - K. Zengler
-  - Jeff Hasty
+  - J. Hasty
   publication_date: '2025-03-25'
   year: 2025
   link: https://doi.org/10.1101/2025.03.24.645055
@@ -143,7 +175,7 @@
   - L. Zaramela
   - Rodolfo A. Salido
   - Qi-Yun Zhu
-  - Erick Armingol
+  - E. Armingol
   - Y. Vázquez-Baeza
   - D. McDonald
   - James T. Sorrentino
@@ -153,10 +185,10 @@
   - Farhana Ali
   - Chenguang Liang
   - Yujie Zhang
-  - Luca Schifanella
+  - L. Schifanella
   - A. Covizzi
   - Alessia Lai
-  - Agostino Riva
+  - A. Riva
   - C. Basting
   - C. Broedlow
   - A. Havulinna
@@ -164,19 +196,19 @@
   - M. Estaki
   - T. Kościółek
   - R. Kuplicki
-  - Teresa A. Victor
+  - T. Victor
   - M. Paulus
-  - Kristen E Savage
+  - Kristen E. Savage
   - J. Benbow
-  - E. Spielfogel
+  - Emma S. Spielfogel
   - C. A. Anderson
   - Maria Elena Martinez
-  - James V. Lacey
+  - J. Lacey
   - Shi Huang
   - Niina Haiminen
   - L. Parida
   - Ho-Cheol Kim
-  - J. Gilbert
+  - Jack A. Gilbert
   - Daniel A. Sweeney
   - S. Allard
   - A. Swafford
@@ -187,9 +219,9 @@
   - V. Salomaa
   - K. Zengler
   - N. Klatt
-  - Jeff Hasty
+  - J. Hasty
   - O. Berteau
-  - Aaron F. Carlin
+  - A. Carlin
   - J. Esko
   - Nathan E. Lewis
   - R. Knight
@@ -200,10 +232,10 @@
 - title: Bacteria as living biosensors for DNA
   journal: Nature reviews bioengineering
   authors:
-  - Katherine O’Connor
+  - Katherine O'Connor
   - Paige Steppe
-  - Daniel L. Worthley
-  - Jeff Hasty
+  - D. Worthley
+  - J. Hasty
   - Robert Cooper
   publication_date: '2025-10-30'
   year: 2025
@@ -213,20 +245,20 @@
     using micov
   journal: Communications Biology
   authors:
-  - Yuhan Weng
-  - C. Guccione
+  - Yu-Han Weng
+  - Caitlin Guccione
   - Daniel McDonald
-  - Renee Oles
+  - Renee E. Oles
   - Suzanne Devkota
   - E. Kopylova
-  - G. Sepich-Poore
+  - G. D. Sepich-Poore
   - Rodolfo A. Salido
   - M. O. Din
   - Se-Jin Song
   - K. Curtius
   - Hiu-Tung Chu
   - A. Bartko
-  - Jeff Hasty
+  - J. Hasty
   - R. Knight
   publication_date: '2025-11-20'
   year: 2025
@@ -239,19 +271,19 @@
   - Stephany Flores Ramos
   - Nicole Siguenza
   - Wu-Ling Zhong
-  - Ipsita Mohanty
+  - I. Mohanty
   - Amulya Lingaraju
-  - R. Richter
+  - R. A. Richter
   - S. Karthikeyan
-  - April L. Lukowski
+  - A. L. Lukowski
   - Qi-Yun Zhu
-  - W. D. Nunes
+  - W. G. Nunes
   - J. Zemlin
   - Z. Xu
-  - Jeff Hasty
-  - Pieter C. Dorrestein
+  - J. Hasty
+  - P. Dorrestein
   - Satchidananda Panda
-  - Rob Knight
+  - R. Knight
   - Amir Zarrinpar
   publication_date: '2025-06-01'
   year: 2025
@@ -264,18 +296,18 @@
   - Stephany Flores Ramos
   - Nicole Siguenza
   - Wu-Ling Zhong
-  - Ipsita Mohanty
+  - I. Mohanty
   - Amulya Lingaraju
-  - R. Richter
+  - R. A. Richter
   - S. Karthikeyan
-  - April L. Lukowski
+  - A. L. Lukowski
   - Qi-Yun Zhu
-  - W. D. Nunes
+  - Wilhan D. Nunes
   - Z. Xu
-  - Jeff Hasty
-  - Pieter C. Dorrestein
+  - J. Hasty
+  - P. Dorrestein
   - Satchidananda Panda
-  - Rob Knight
+  - R. Knight
   - Amir Zarrinpar
   publication_date: '2025-05-01'
   year: 2025
@@ -307,7 +339,7 @@
   - Niklas Van Der Wagt
   - Arnav Tayal
   - L. Tsimring
-  - Jeff Hasty
+  - J. Hasty
   publication_date: '2024-02-08'
   year: 2024
   link: https://doi.org/10.1021/acssynbio.3c00617
@@ -317,7 +349,7 @@
   authors:
   - Shalni Kumar
   - Andrew Lezia
-  - Jeff Hasty
+  - J. Hasty
   publication_date: '2024-06-18'
   year: 2024
   link: https://doi.org/10.1038/s41564-024-01706-w
@@ -331,8 +363,8 @@
   - Muyao Wu
   - Elina Olson
   - Aayush Somani
-  - AM Feist
-  - Jeff Hasty
+  - A. Feist
+  - J. Hasty
   publication_date: '2024-03-13'
   year: 2024
   link: https://doi.org/10.1101/2024.03.13.583595
@@ -343,11 +375,11 @@
   - Nicole Siguenza
   - Arianna Brevi
   - Joanna T. Zhang
-  - A. Pabani
+  - Arman Pabani
   - Abhinav Bhushan
   - Moumita Das
   - You-Song Ding
-  - Jeff Hasty
+  - J. Hasty
   - Pradipta Ghosh
   - Amir Zarrinpar
   publication_date: '2024-04-01'
@@ -358,7 +390,7 @@
   journal: Nature reviews. Gastroenterology & hepatology
   authors:
   - Joanna T. Zhang
-  - Jeff Hasty
+  - J. Hasty
   - Amir Zarrinpar
   publication_date: '2024-02-14'
   year: 2024
@@ -368,12 +400,12 @@
     Nissle 1917
   journal: Cancers
   authors:
-  - Georgette Radford
+  - Georgette A. Radford
   - L. Vrbanac
-  - R. de Nys
-  - Daniel L. Worthley
+  - Rebekah de Nys
+  - D. Worthley
   - Josephine A. Wright
-  - Jeff Hasty
+  - J. Hasty
   - S. Woods
   publication_date: '2024-08-26'
   year: 2024
@@ -426,12 +458,12 @@
   - Nobumi Suzuki
   - Young K. Lee
   - M. Ichinose
-  - Georgette Radford
+  - Georgette A. Radford
   - F. Ryan
   - Shalni Kumar
   - Elaine M. Thomas
   - L. Vrbanac
-  - Rob Knight
+  - R. Knight
   - S. Woods
   - D. Worthley
   - J. Hasty
@@ -445,11 +477,11 @@
   authors:
   - Thomas Riffelmacher
   - Mallory Paynich Murray
-  - Chantal Wientjens
+  - C. Wientjens
   - Shilpi Chandra
   - Viankail Cedillo-Castelan
   - Ting-Fang Chou
-  - Sara McArdle
+  - S. McArdle
   - Christopher H. Dillingham
   - Jordan J. Devereaux
   - Aaron C. Nilsen
@@ -467,7 +499,7 @@
 - title: Fabrication of Microfluidic Devices for Continuously Monitoring Yeast Aging
   journal: Bio-protocol
   authors:
-  - R. O'Laughlin
+  - Richard O'Laughlin
   - Emerald Forrest
   - J. Hasty
   - Nan Hao
@@ -483,7 +515,7 @@
   - Andrew Lezia
   - Anand V. Sastry
   - B. Palsson
-  - Jeff Hasty
+  - J. Hasty
   publication_date: '2023-11-22'
   year: 2023
   link: https://doi.org/10.1038/s41467-023-43173-7
@@ -492,7 +524,7 @@
   journal: Current opinion in microbiology
   authors:
   - A. Chiang
-  - Jeff Hasty
+  - J. Hasty
   publication_date: '2023-09-11'
   year: 2023
   link: https://doi.org/10.1016/j.mib.2023.102380
@@ -502,10 +534,10 @@
   journal: Bio-protocol
   authors:
   - Elizabeth Stasiowski
-  - R. O'Laughlin
+  - Richard O'Laughlin
   - Shayna E Holness
   - Nicholas Csicsery
-  - Jeff Hasty
+  - J. Hasty
   - Nan Hao
   publication_date: '2023-11-20'
   year: 2023
@@ -515,13 +547,13 @@
     Gene Expression in Yeast
   journal: ACS synthetic biology
   authors:
-  - R. O'Laughlin
+  - Richard O'Laughlin
   - Quoc Tran
   - Andrew Lezia
   - Wasu Ngamkanjanarat
   - Philip Emmanuele
   - Nan Hao
-  - Jeff Hasty
+  - J. Hasty
   publication_date: '2023-12-11'
   year: 2023
   link: https://doi.org/10.1021/acssynbio.3c00184
@@ -553,10 +585,10 @@
   authors:
   - M. Stevanovic
   - Thomas Boukéké-Lesplulier
-  - Lukas Hupe
+  - L. Hupe
   - J. Hasty
   - Philip Bittihn
-  - Daniel Schultz
+  - D. Schultz
   publication_date: '2022-04-27'
   year: 2022
   link: https://doi.org/10.3389/fmicb.2022.740259
@@ -567,7 +599,7 @@
   authors:
   - M. Stevanovic
   - Thomas Boukéké-Lesplulier
-  - Lukas Hupe
+  - L. Hupe
   - J. Hasty
   - Philip Bittihn
   - D. Schultz
@@ -581,10 +613,10 @@
   authors:
   - Julie Paxman
   - Zheng Zhou
-  - R. O'Laughlin
+  - Richard O'Laughlin
   - Yuting Liu
   - Yang Li
-  - Wanying Tian
+  - Wan-Ying Tian
   - He-Tian Su
   - Y. Jiang
   - Shayna E Holness
@@ -645,7 +677,7 @@
   - Baylee J. Russell
   - Steven D. Brown
   - Nicole Siguenza
-  - I. Mai
+  - Irene Mai
   - Anand R. Saran
   - Amulya Lingaraju
   - E. Maissy
@@ -654,7 +686,7 @@
   - Concepcion Sanchez
   - Leigh-Ana M. Rossitto
   - Y. Miyamoto
-  - R. Richter
+  - R. A. Richter
   - S. Ho
   - L. Eckmann
   - J. Hasty
@@ -669,7 +701,7 @@
 - title: The microbiome and human cancer
   journal: Science (New York, N.Y.)
   authors:
-  - G. Sepich-Poore
+  - G. D. Sepich-Poore
   - L. Zitvogel
   - R. Straussman
   - J. Hasty
@@ -751,7 +783,7 @@
   - Yang Li
   - Y. Jiang
   - Julie Paxman
-  - R. O'Laughlin
+  - Richard O'Laughlin
   - Stephen Klepin
   - Yuelian Zhu
   - L. Pillus
@@ -768,9 +800,9 @@
   - Garrett Graham
   - Nicholas Csicsery
   - Elizabeth Stasiowski
-  - G. Thouvenin
+  - Gregoire Thouvenin
   - W. Mather
-  - Michael S Ferry
+  - M. Ferry
   - Scott Cookson
   - J. Hasty
   publication_date: '2020-01-23'
@@ -781,7 +813,7 @@
   journal: eLife
   authors:
   - Liyang Xiong
-  - Yuansheng Cao
+  - Yuan-Sheng Cao
   - Robert M. Cooper
   - W. Rappel
   - J. Hasty
@@ -803,27 +835,27 @@
   - Tadashi Lida
   - Ryota Ando
   - Nobumi Suzuki
-  - Tamsin R. M. Lannagan
+  - T. Lannagan
   - Jia Q. Ng
   - A. Hara
   - Yukihiro Shiraki
   - S. Mii
   - M. Ichinose
   - L. Vrbanac
-  - Matthew J. Lawrence
+  - M. Lawrence
   - T. Sammour
   - K. Uehara
   - G. Davies
   - L. Lisowski
-  - Ian Alexander
+  - I. Alexander
   - Y. Hayakawa
-  - Lisa M. Butler
-  - A. C. Zannettino
+  - L. Butler
+  - A. Zannettino
   - M. O. Din
   - J. Hasty
-  - A. D. Burt
+  - A. Burt
   - S. Leedham
-  - Anil K. Rustgi
+  - A. Rustgi
   - S. Mukherjee
   - Timothy C. Wang
   - A. Enomoto
@@ -848,7 +880,7 @@
   - Yang Li
   - Y. Jiang
   - Julie Paxman
-  - R. O'Laughlin
+  - Richard O'Laughlin
   - L. Pillus
   - L. Tsimring
   - J. Hasty
@@ -874,7 +906,7 @@
   authors:
   - Meng Jin
   - Yang Li
-  - R. O'Laughlin
+  - Richard O'Laughlin
   - Philip Bittihn
   - L. Pillus
   - L. Tsimring
@@ -911,7 +943,7 @@
     Saccharomyces cerevisiae
   journal: Translational medicine of aging
   authors:
-  - R. O'Laughlin
+  - Richard O'Laughlin
   - Meng Jin
   - Yang Li
   - L. Pillus
@@ -927,7 +959,7 @@
   journal: Scientific Reports
   authors:
   - Bridget L. Baumgartner
-  - R. O'Laughlin
+  - Richard O'Laughlin
   - Meng Jin
   - L. Tsimring
   - Nan Hao
@@ -952,7 +984,7 @@
   authors:
   - Philip Bittihn
   - M. O. Din
-  - Lev S. Tsimring
+  - L. Tsimring
   - J. Hasty
   publication_date: '2018-03-22'
   year: 2018
@@ -963,7 +995,7 @@
   authors:
   - Yang Li
   - Meng Jin
-  - R. O'Laughlin
+  - Richard O'Laughlin
   - Philip Bittihn
   - L. Tsimring
   - L. Pillus
@@ -981,7 +1013,7 @@
   - M. O. Din
   - Philip Bittihn
   - Liyang Xiong
-  - Lev S. Tsimring
+  - L. Tsimring
   - J. Hasty
   publication_date: '2017-06-12'
   year: 2017
@@ -1010,7 +1042,7 @@
 - title: Synchronized DNA cycling across a bacterial population
   journal: Nature Genetics
   authors:
-  - Leo Baumgart
+  - Leo A. Baumgart
   - W. Mather
   - J. Hasty
   publication_date: '2017-07-10'
@@ -1044,7 +1076,7 @@
   authors:
   - Rodriguez-Lujan Irene
   - J. Hasty
-  - Huerta Ramon
+  - R. Huerta
   publication_date: null
   year: 2017
   link: https://www.semanticscholar.org/paper/6835f0233c846b0eaef92e707e5e440960603c90
@@ -1052,7 +1084,7 @@
 - title: Criticality and Adaptivity in Enzymatic Networks.
   journal: Biophysical journal
   authors:
-  - Paul J. Steiner
+  - P. J. Steiner
   - Ruth J. Williams
   - J. Hasty
   - L. Tsimring
@@ -1066,12 +1098,12 @@
   - M. O. Din
   - T. Danino
   - Arthur Prindle
-  - M. Skalak
+  - Matthew Skalak
   - Jangir Selimkhanov
   - Kaitlin Allen
-  - E. Julio
+  - Ellixis Julio
   - Eta Atolia
-  - Lev S. Tsimring
+  - L. Tsimring
   - S. Bhatia
   - J. Hasty
   publication_date: '2016-07-20'
@@ -1130,7 +1162,7 @@
   authors:
   - Sze-Lu-Ke Chung
   - Jangir Selimkhanov
-  - Leo Baumgart
+  - Leo A. Baumgart
   - S. Cohen
   - S. Golden
   - Natalie A. Cookson
@@ -1156,7 +1188,7 @@
   - T. Danino
   - Arthur Prindle
   - Gabriel A. Kwong
-  - M. Skalak
+  - Matthew Skalak
   - Howard J. Li
   - Kaitlin Allen
   - J. Hasty
@@ -1170,9 +1202,9 @@
   authors:
   - J. Hasty
   - Scott Cookson
-  - Michael S Ferry
+  - M. Ferry
   - R. Huerta
-  - Leo Baumgart
+  - Leo A. Baumgart
   - Garrett Graham
   - Ryan Johnson
   publication_date: '2015-03-01'
@@ -1213,7 +1245,7 @@
   - G. Fiore
   - E. Orabona
   - L. de Stefano
-  - Michael S Ferry
+  - M. Ferry
   - J. Hasty
   - M. di Bernardo
   - D. di Bernardo
@@ -1245,6 +1277,20 @@
   year: 2014
   link: https://www.semanticscholar.org/paper/ef3fd8940978455f2ec942c1fc9dc8bbacceda6f
   pubID: ArticleDynamicLocalizationOfTheCyanobacterialCircadianClockProteins
+- title: Dynamic Localization of the Cyanobacterial Circadian Clock Proteins
+  journal: 'Current biology : CB'
+  authors:
+  - S. Cohen
+  - M. Erb
+  - Jangir Selimkhanov
+  - Guo-Gang Dong
+  - J. Hasty
+  - J. Pogliano
+  - S. Golden
+  publication_date: '2014-08-07'
+  year: 2014
+  link: https://doi.org/10.1016/j.cub.2014.07.036
+  pubID: DynamicLocalizationOfTheCyanobacterialCircadianClockProteins
 - title: Dual Delayed Feedback Provides Sensitivity and Robustness to the NF-κB Signaling
     Module
   journal: PLoS Computational Biology
@@ -1306,7 +1352,7 @@
 - title: Synthetic biology approaches to biofuel production
   journal: Biofuels
   authors:
-  - Michael S Ferry
+  - M. Ferry
   - J. Hasty
   - Natalie A. Cookson
   publication_date: '2012-01-01'
@@ -1327,7 +1373,7 @@
   year: 2012
   link: https://doi.org/10.1021/sb300060e
   pubID: GeneticCircuitsInSalmonellaTyphimurium
-- title: Vacuum-assisted cell loading enables shear-free mammalian microfluidic culture.
+- title: Vacuum-assisted cell loading enables shear-free mammalian microfluidic culture
   journal: Lab on a chip
   authors:
   - Martin Kolnik
@@ -1359,7 +1405,7 @@
   journal: ACS Synthetic Biology
   authors:
   - T. Danino
-  - Justin H. Lo
+  - J. Lo
   - Arthur Prindle
   - J. Hasty
   - S. Bhatia
@@ -1367,6 +1413,28 @@
   year: 2012
   link: https://doi.org/10.1021/sb3000639
   pubID: InVivoGeneExpressionDynamicsOfTumorTargetedBacteria
+- title: Sensing array of radically coupled genetic biopixels
+  journal: The FASEB Journal
+  authors:
+  - J. Hasty
+  publication_date: '2012-04-01'
+  year: 2012
+  link: https://doi.org/10.1096/fasebj.26.1_supplement.468.1
+  pubID: SensingArrayOfRadicallyCoupledGeneticBiopixels
+- title: Synthetic biology in clinically relevant microbes
+  journal: null
+  authors:
+  - Arthur Prindle
+  - Jangir Selimkhanov
+  - T. Danino
+  - Phillip Samayoa
+  - 2Anna
+  - Sangeeta N. Bhatia
+  - J. Hasty
+  publication_date: null
+  year: 2012
+  link: https://www.semanticscholar.org/paper/eec6a9e6216707a1e71761cf9885c2276294035d
+  pubID: SyntheticBiologyInClinicallyRelevantMicrobes
 - title: Recent Advances in Single-Cell Studies of Gene Regulation
   journal: Current Opinion in Biotechnology
   authors:
@@ -1380,7 +1448,7 @@
 - title: 'Microfluidics for Synthetic Biology: From Design to Execution'
   journal: Methods in enzymology
   authors:
-  - Michael S Ferry
+  - M. Ferry
   - Ivan A. Razinkov
   - J. Hasty
   publication_date: null
@@ -1393,10 +1461,10 @@
   authors:
   - Natalie A. Cookson
   - W. Mather
-  - Tal Danino
+  - T. Danino
   - O. Mondragón-Palomino
   - Ruth J. Williams
-  - Lev S. Tsimring
+  - L. Tsimring
   - J. Hasty
   publication_date: '2011-12-20'
   year: 2011
@@ -1458,7 +1526,7 @@
   authors:
   - Bridget L. Baumgartner
   - Matthew R. Bennett
-  - Michael S Ferry
+  - M. Ferry
   - Tracy L. Johnson
   - L. Tsimring
   - J. Hasty
@@ -1530,8 +1598,8 @@
   journal: 'Fungal genetics and biology : FG & B'
   authors:
   - E. Castro-Longoria
-  - Michael S Ferry
-  - S. Bartnicki-García
+  - M. Ferry
+  - S. Bartnicki-García
   - J. Hasty
   - S. Brody
   publication_date: '2010-01-04'
@@ -1553,7 +1621,7 @@
 - title: Phenotypic impact of regulatory noise in cellular stress-response pathways
   journal: Systems and Synthetic Biology
   authors:
-  - D. Zhuravel
+  - Daniil Zhuravel
   - Dawn Fraser
   - Simon J. G. St-Pierre
   - Lioudmila Tepliakova
@@ -1585,11 +1653,24 @@
   year: 2010
   link: https://doi.org/10.1038/nature08753
   pubID: ASynchronizedQuorumOfGeneticClocks
+- title: 'Network news : prime time for systems biology of the plant circadian clock'
+  journal: null
+  authors:
+  - C. Robertson
+  - Mcclung
+  - R. Gutiérrez
+  - J. Hasty
+  - A. Hoffmann
+  - S. Golden
+  publication_date: null
+  year: 2010
+  link: https://www.semanticscholar.org/paper/9692528d8159b76a8a6fa1efcd66b8d1638496d5
+  pubID: NetworkNewsPrimeTimeForSystemsBiologyOfThePlantCircadianClock
 - title: 'The pedestrian watchmaker: Genetic clocks from engineered oscillators'
   journal: FEBS letters
   authors:
   - Natalie A. Cookson
-  - Lev S. Tsimring
+  - L. Tsimring
   - J. Hasty
   publication_date: '2009-12-17'
   year: 2009
@@ -1709,7 +1790,7 @@
   journal: ''
   authors:
   - N. Ostroff
-  - Michael S Ferry
+  - M. Ferry
   - Scott Cookson
   - Tracy L. Johnson
   - J. Hasty
@@ -1732,7 +1813,7 @@
   journal: Physical Biology
   authors:
   - Ting Lu
-  - Michael S Ferry
+  - M. Ferry
   - Ron Weiss
   - J. Hasty
   publication_date: '2008-08-13'
@@ -1742,7 +1823,7 @@
 - title: A fast, robust, and tunable synthetic gene oscillator
   journal: Nature
   authors:
-  - J. Stricker
+  - Jesse Stricker
   - Scott Cookson
   - Matthew R. Bennett
   - W. Mather
@@ -1797,7 +1878,7 @@
   journal: Molecular Systems Biology
   authors:
   - Chris Grilly
-  - J. Stricker
+  - Jesse Stricker
   - W. L. Pang
   - Matthew R. Bennett
   - J. Hasty
@@ -1912,7 +1993,7 @@
   journal: Proceedings of the National Academy of Sciences of the United States of
     America
   authors:
-  - Dmitri A. Bratsun
+  - D. Bratsun
   - D. Volfson
   - L. Tsimring
   - J. Hasty
@@ -1923,7 +2004,7 @@
 - title: Non-Markovian processes in gene regulation (Keynote Address)
   journal: null
   authors:
-  - Dmitri A. Bratsun
+  - D. Bratsun
   - D. Volfson
   - J. Hasty
   - L. Tsimring
@@ -1958,7 +2039,7 @@
   journal: Proceedings of the National Academy of Sciences of the United States of
     America
   authors:
-  - Farren J. Isaacs
+  - F. Isaacs
   - J. Hasty
   - C. Cantor
   - J. Collins
@@ -1993,7 +2074,7 @@
     Vivo Stochastic Dynamics'
   journal: null
   authors:
-  - Farren J. Isaacs
+  - F. Isaacs
   - J. Hasty
   - C. Cantor
   - J. Collins
@@ -2046,7 +2127,7 @@
   journal: Chaos
   authors:
   - J. Hasty
-  - Farren J. Isaacs
+  - F. Isaacs
   - M. Dolnik
   - D. McMillen
   - J. Collins
@@ -2069,7 +2150,7 @@
   - J. Hasty
   - James J. Collins
   - K. Wiesenfeld
-  - Peter Grigg
+  - P. Grigg
   publication_date: '2001-10-01'
   year: 2001
   link: https://doi.org/10.1152/JN.2001.86.4.2097
@@ -2079,7 +2160,7 @@
   authors:
   - J. Hasty
   - D. McMillen
-  - Farren J. Isaacs
+  - F. Isaacs
   - J. Collins
   publication_date: '2001-04-01'
   year: 2001
@@ -2151,6 +2232,18 @@
   year: 1997
   link: https://www.semanticscholar.org/paper/2e1c0396eca2e1f64884a2541e4ab87eea47805d
   pubID: ARenormalizationGroupStudyOfSelfOrganizedCriticality
+- title: Reproductive toxicology. 1-Chloro-2-propanol.
+  journal: Environmental Health Perspectives
+  authors:
+  - Chris Grilly
+  - Jesse Stricker
+  - W. L. Pang
+  - Matthew R. Bennett
+  - J. Hasty
+  publication_date: '1997-02-01'
+  year: 1997
+  link: https://doi.org/10.1289/ehp.105-1470244
+  pubID: ReproductiveToxicology1Chloro2Propanol
 - title: Modeling the genetic dual-feedback oscillator
   journal: null
   authors:
@@ -2162,3 +2255,19 @@
   year: null
   link: https://www.semanticscholar.org/paper/144b836abb41b20393b05e18485d2bcae6cb92ae
   pubID: ModelingTheGeneticDualFeedbackOscillator
+- title: MIT Open Access Articles In-Vivo Real-Time Control of Protein Expression
+    from Endogenous and Synthetic Gene Networks
+  journal: null
+  authors:
+  - F. Menolascina
+  - G. Fiore
+  - E. Orabona
+  - L. de Stefano
+  - M. Ferry
+  - J. Hasty
+  - M. di Bernardo
+  - D. di Bernardo
+  publication_date: null
+  year: null
+  link: https://www.semanticscholar.org/paper/0a39eb7d215eba3447b9f9dcf1de68d714093c78
+  pubID: MitOpenAccessArticlesInVivoRealTimeControlOfProteinExpressionFromEndogenousAndSyntheticGeneNetworks
